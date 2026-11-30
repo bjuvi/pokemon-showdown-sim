@@ -3,8 +3,6 @@
 ## Overview
 A local 3v3 turn-based battle game inspired by Pokémon Showdown, built in Python using the Turtle graphics module. Players face off against a CPU opponent using a roster that includes Garchomp, Greninja, Mimikyu, Pidgeot, Scyther, and Shiny Groudon. The goal was to build a full event-driven game with team previews, combat math, and win/loss handling—without relying on a full game engine like Pygame.
 
-![Battle Screen Screenshot](images/battle-screen.png)
-*In-game battle UI showing color-coded move buttons, HP tracking, and front/back sprites.*
 
 ## How It Works
 * **UI & Event Handling:** Built separate screens for the main menu, a type-matchup information page, team preview, battle view, switch menu, and a Play Again reset loop.
@@ -18,3 +16,4 @@ A local 3v3 turn-based battle game inspired by Pokémon Showdown, built in Pytho
 * **UI Alignment:** Reworked button hitboxes and text-box coordinates so attack buttons, switch options, and damage pop-ups stayed aligned across screen transitions.
 
 ## Video Demo
+[![Watch the Pokemon Showdown Demo](https://img.youtube.com/vi/w-UhKOzeFpg/hqdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
