@@ -16,4 +16,4 @@ A local 3v3 turn-based battle game inspired by Pokémon Showdown, built in Pytho
 * **UI Alignment:** Reworked button hitboxes and text-box coordinates so attack buttons, switch options, and damage pop-ups stayed aligned across screen transitions.
 
 ## Video Demo
-[![Watch the Pokemon Showdown Demo](https://img.youtube.com/vi/w-UhKOzeFpg/hqdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[Watch the 1-minute walkthrough video here](https://youtu.be/w-UhKOzeFpg)
